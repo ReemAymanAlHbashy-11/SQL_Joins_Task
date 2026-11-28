@@ -20,9 +20,9 @@ Relationships
 
 | File | Description |
 |---|---|
-| joins_project.sql | Table creation, data insertion, and solutions for all 15 questions |
-| joins_task.pdf | Screenshots of the results with short explanations |
-| data/ | CSV files used to load the tables |
+| SQLsolve.sql | Table creation, data insertion, and solutions for all 15 questions |
+| Joins_Task.pdf | Screenshots of the results with short explanations |
+| Data/ | CSV files used to load the tables |
 
 ## How to Run
 
